@@ -5,9 +5,9 @@
 
 ### Install dan Update
 * [Panduan install Aplikasi Mobile Layanan Mandiri]()
-* [Panduan install API OpenSID](https://github.com/OpenSID/OpenSID/wiki/Cara-Install-OpenSID-API)
+* [Panduan install OpenSID API](https://github.com/OpenSID/OpenSID/wiki/Cara-Install-OpenSID-API)
 * [Panduan update Aplikasi Mobile Layanan Mandiri]()
-* [Panduan update API OpenSID]()
+* [Panduan update OpenSID API]()
 
 ### Pendaftaran Layanan Mandiri
 * [Mendaftar Layanan Mandiri melalui Operator Desa dengan datang langsung ke kantor desa.](https://github.com/OpenSID/OpenSID/wiki/Pendaftar-Layanan-Mandiri)
