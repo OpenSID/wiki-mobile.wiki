@@ -1,8 +1,10 @@
-## Selamat datang di Panduan Aplikasi Mobile dan API OpenSID!
+## Selamat datang di Panduan Aplikasi Mobile Layanan Mandiri dan API OpenSID!
 
 ### Aplikasi Mobile Layanan Mandiri OpenSID
-Aplikasi Mobile Layanan Mandiri OpenSID ini merupkan bagian dari aplikasi yang diintegrasikan dengan OpenSID (https://github.com/OpenSID/OpenSID) yang dapat digunakan melalui mobile oleh pengguna atau warga yang sudah terdaftar di layanan mandiri, dan juga pastikan
-API OpenSID sudah terinstall di hosting bagi desa yang sudah berlangganan OpenSID premium. 
+Aplikasi Mobile Layanan Mandiri OpenSID ini merupkan bagian dari aplikasi yang diintegrasikan dengan OpenSID (https://github.com/OpenSID/OpenSID) yang dapat digunakan melalui mobile oleh pengguna atau warga yang sudah terdaftar di layanan mandiri. 
+
+### OpenSID API
+OpenSID API adalah sebuah sistem tambahan yang menghubungkan OpenSID agar bisa menggunakan layanan mobile dan aplikasi PBB. OpenSID API dapat diintegrasikan bagi pelanggan OpenSID premium.
 
 ### Format Panduan ini
 Panduan ini berbentuk _wiki_, terdiri dari halaman-halaman yang dihubungkan melalui tautan di teks halaman. 
@@ -19,7 +21,7 @@ Panduan dan tutorial <b>Aplikasi Mobile Layanan Mandiri OpenSID</b> lainnya dapa
 * [Panduan update OpenSID API]()
 
 ### Pendaftaran Layanan Mandiri
-Pengguna Aplikasi Mobile ini harus sudah memiliki akun layanan mandiri dimasing-masing desa yang sudah menggunakan OpenSID premium dan sudah di konfigurasi API OpenSID. Adapun cara pendaftaran akun layanan mandiri yaitu dengan cara berikut :
+Pengguna Aplikasi Mobile ini harus sudah memiliki akun layanan mandiri dimasing-masing desa yang sudah menggunakan OpenSID premium dan sudah di konfigurasi OpenSID API. Adapun cara pendaftaran akun layanan mandiri yaitu dengan cara berikut :
 
 * [Mendaftar Layanan Mandiri melalui Operator Desa dengan datang langsung ke kantor desa.](https://github.com/OpenSID/OpenSID/wiki/Pendaftar-Layanan-Mandiri)
 * [Mendaftar Layanan mandiri dilakukan oleh warga melalui daftar online.](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-pendaftaran-akun-layanan-mandiri)
