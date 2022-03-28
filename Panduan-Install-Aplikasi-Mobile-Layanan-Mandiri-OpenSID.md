@@ -1,7 +1,7 @@
 Aplikasi Mobile Layanan Mandiri OpenSID dapat digunakan oleh pengguna dengan catatan sudah terdaftar pada akun layanan mandiri dimana Desa pengguna tersebut sudah terintegrasi dengan OpenSID API. Apabila belum terdaftar maka dapat mendaftarkan diri terlebih dahulu, silahkan cari panduan [[Cara Mendaftar Akun Layanan Mandiri]].
 
-### Panduan Instal Aplikasi Mobile Layanan Mandiri OpenSID
-cara instal aplikasi mobile layanan mandiri yaitu dengan langkah berikut:
+### Panduan Install Aplikasi Mobile Layanan Mandiri OpenSID
+cara install aplikasi mobile layanan mandiri yaitu dengan langkah berikut:
 1. Buka Aplikasi Play Store di mobile/handphone Anda
 2. Pada menu pencarian ketikan opensid, klik tombol instal atau klik **Layanan mandiri OpenSID** OpenDESA untuk melihat ulasan dan tentang aplikasi, serta fitur yang terbaru pada versi tersebut.
 
