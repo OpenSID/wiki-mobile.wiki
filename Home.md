@@ -1,4 +1,4 @@
-## Selamat datang di Panduan Aplikasi Mobile Layanan Mandiri dan API OpenSID!
+## Selamat datang di Panduan Aplikasi Mobile Layanan Mandiri dan OpenSID API!
 
 ### Aplikasi Mobile Layanan Mandiri OpenSID
 Aplikasi Mobile Layanan Mandiri OpenSID ini merupkan bagian dari aplikasi yang diintegrasikan dengan OpenSID (https://github.com/OpenSID/OpenSID) yang dapat digunakan melalui mobile oleh pengguna atau warga yang sudah terdaftar di layanan mandiri. 
@@ -15,10 +15,10 @@ Panduan dan tutorial <b>Aplikasi Mobile Layanan Mandiri OpenSID</b> lainnya dapa
 
 ### Install dan Update
 
-* [Panduan install Aplikasi Mobile Layanan Mandiri OpenSID]()
+* [[Panduan install Aplikasi Mobile Layanan Mandiri OpenSID]]
 * [Panduan install OpenSID API](https://github.com/OpenSID/OpenSID/wiki/Cara-Install-OpenSID-API)
-* [Panduan update Aplikasi Mobile Layanan Mandiri OpenSID]()
-* [Panduan update OpenSID API]()
+* [[Panduan update Aplikasi Mobile Layanan Mandiri OpenSID]]
+* [Panduan update OpenSID API](https://github.com/OpenSID/OpenSID/wiki/Cara-Update-OpenSID-API)
 
 ### Pendaftaran Layanan Mandiri
 Pengguna Aplikasi Mobile ini harus sudah memiliki akun layanan mandiri dimasing-masing desa yang sudah menggunakan OpenSID premium dan sudah di konfigurasi OpenSID API. Adapun cara pendaftaran akun layanan mandiri yaitu dengan cara berikut :
