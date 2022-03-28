@@ -1,4 +1,4 @@
-<h1 align="center">[[https://media1.giphy.com/media/YveN69j7YDHnETC5Rg/giphy.gif?cid=790b7611b655d6cdab9bf3620da847bd76cc7c8352869d15&rid=giphy.gif|alt="Logo OpenSID"|height=100px|width=100px]]<br>Panduan Aplikasi Mobile dan API OpenSID</h1>
+<h1 align="center">[[https://media1.giphy.com/media/YveN69j7YDHnETC5Rg/giphy.gif?cid=790b7611b655d6cdab9bf3620da847bd76cc7c8352869d15&rid=giphy.gif|alt="Logo OpenSID"|height=100px|width=100px]]<br>Panduan Aplikasi Mobile Layanan Mandiri dan OpenSID API </h1>
 
 ### Aplikasi Mobile OpenSID
 - [[Home]]
@@ -6,8 +6,8 @@
 ### Install dan Update
 * [[Panduan install Aplikasi Mobile Layanan Mandiri OpenSID]]
 * [Panduan install OpenSID API](https://github.com/OpenSID/OpenSID/wiki/Cara-Install-OpenSID-API)
-* [Panduan update Aplikasi Mobile Layanan Mandiri]()
-* [Panduan update OpenSID API]()
+* [[Panduan update Aplikasi Mobile Layanan Mandiri OpenSID]]
+* [Panduan update OpenSID API](https://github.com/OpenSID/OpenSID/wiki/Cara-Update-OpenSID-API)
 
 ### Pendaftaran Layanan Mandiri
 * [Mendaftar Layanan Mandiri melalui Operator Desa dengan datang langsung ke kantor desa.](https://github.com/OpenSID/OpenSID/wiki/Pendaftar-Layanan-Mandiri)
