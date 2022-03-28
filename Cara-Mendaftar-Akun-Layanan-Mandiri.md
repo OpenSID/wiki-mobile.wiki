@@ -1,0 +1,4 @@
+Pengguna Aplikasi Mobile Layanan Mandiri OpenSID harus sudah memiliki akun layanan mandiri dimasing-masing desa yang sudah menggunakan OpenSID premium dan sudah di konfigurasi API OpenSID. Adapun cara pendaftaran akun layanan mandiri yaitu dengan cara berikut :
+
+* [Mendaftar Layanan Mandiri melalui Operator Desa dengan datang langsung ke kantor desa.](https://github.com/OpenSID/OpenSID/wiki/Pendaftar-Layanan-Mandiri)
+* [Mendaftar Layanan mandiri dilakukan oleh warga melalui daftar online.](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-pendaftaran-akun-layanan-mandiri)
