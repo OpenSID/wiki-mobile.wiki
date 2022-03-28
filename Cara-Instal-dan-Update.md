@@ -1,4 +1,5 @@
 ### Panduan Install Aplikasi Mobile Layanan Mandiri OpenSID
+Langkah-langkah install Aplikasi Mobile Layanan Mandiri OpenSID dengan mengikuti langkah pada link https://github.com/OpenSID/wiki-mobile/wiki/Panduan-Install-Aplikasi-Mobile-Layanan-Mandiri-OpenSID.
 
 ### Panduan install OpenSID API
 Agar desa Anda bisa menggunakan Aplikasi Mobile Layanan Mandiri OpenSID maka ada tahapan yang perlu Anda lakukan terlebih dahulu, yaitu menghubungkan OpenSID desa Anda dengan OpenSID API untuk melakukan pertukaran data.
