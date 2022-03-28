@@ -1,4 +1,4 @@
-Aplikasi Mobile Layanan Mandiri OpenSID dapat digunakan oleh pengguna dengan catatan sudah terdaftar pada akun layanan mandiri dimana Desa pengguna tersebut sudah terintegrasi dengan OpenSID API. Apabila belum terdaftar maka dapat mendaftarkan diri terlebih dahulu, silahkan cari panduan [[cara mendaftar akun layanan mandiri]].
+Aplikasi Mobile Layanan Mandiri OpenSID dapat digunakan oleh pengguna dengan catatan sudah terdaftar pada akun layanan mandiri dimana Desa pengguna tersebut sudah terintegrasi dengan OpenSID API. Apabila belum terdaftar maka dapat mendaftarkan diri terlebih dahulu, silahkan cari panduan [[Cara Mendaftar Akun Layanan Mandiri]].
 
 ### Panduan Instal Aplikasi Mobile Layanan Mandiri OpenSID
 cara instal aplikasi mobile layanan mandiri yaitu dengan langkah berikut:
