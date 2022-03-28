@@ -4,7 +4,7 @@
 - [[Home]]
 
 ### Install dan Update
-* [[Panduan instal Aplikasi Mobile Layanan Mandiri]]
+* [[Panduan instal Aplikasi Mobile Layanan Mandiri OpenSID]]
 * [Panduan install OpenSID API](https://github.com/OpenSID/OpenSID/wiki/Cara-Install-OpenSID-API)
 * [Panduan update Aplikasi Mobile Layanan Mandiri]()
 * [Panduan update OpenSID API]()
