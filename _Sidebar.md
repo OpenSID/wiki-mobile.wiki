@@ -18,6 +18,7 @@
 **[[Login]]**
 * [Login Aplikasi Sudah Memiliki Akun](https://github.com/OpenSID/wiki-mobile/wiki/Login#login-aplikasi-sudah-memiliki-akun-layanan-mandiri)
 * [Login Aplikasi Demo](https://github.com/OpenSID/wiki-mobile/wiki/Login#login-aplikasi-demo)
+* [Gambar Tampilan Halaman Login](https://github.com/OpenSID/wiki-mobile/wiki/Login#gambar-tampilan-halaman-login)
 * [[Lupa Pin]]
 
 **[[Beranda]]**<br>
