@@ -15,6 +15,8 @@
 
 ## **[[Halaman Aplikasi Mobile]]**
 **[[Login]]**<br>
+*[Login Aplikasi Sudah Memiliki Akun](https://github.com/OpenSID/wiki-mobile/wiki/Login#login-aplikasi-sudah-memiliki-akun-layanan-mandiri)*<br>
+
 **[[Beranda]]**<br>
 **[[Artikel]]**<br>
 **[[Pesan]]**<br>
