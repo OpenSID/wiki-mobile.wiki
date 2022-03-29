@@ -20,6 +20,7 @@ Login Aplikasi Demo ini digunakan untuk Anda yang belum memiliki akun Layanan Ma
 6. Ketikan PIN atau Password (Lihat Gambar 5).
 7. Klik tombol "Masuk" (Lihat Gambar 5).
 
+### Gambar Tampilan Halaman Login
 <img width="30%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160615331-bf6e07b5-80bc-44cd-b592-06b98617cfd2.jpg">
 <img width="30%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160615599-6c5ff78f-747d-4508-8757-b64e2dfd1b5c.jpg">
 <img width="30%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160615804-4f9551f1-9d6d-4b7d-a59b-cab1a5580054.jpg">
