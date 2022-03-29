@@ -18,8 +18,20 @@
 * [Gambar Tampilan Halaman Login](https://github.com/OpenSID/wiki-mobile/wiki/Login#gambar-tampilan-halaman-login)
 * [[Lupa Pin]]
 
-**[[Beranda]]**<br>
-**[[Artikel]]**<br>
+**[[Beranda]]**
+* [[Ajukan Surat]]
+* [[Arsip Surat]]
+* [[Profil Saya]]
+* [[Dokumen]]
+* [[Bantuan]]
+* [[Agenda Desa]]
+
+**[[Artikel]]**
+* [[Daftar Artikel]]
+* [[Isi Artikel]]
+* [[Share Artikel]]
+* [[Komentar Artikel]]
+
 **[[Pesan]]**<br>
 **[[Dokumen]]**<br>
 **[[Profil]]**<br>
