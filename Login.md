@@ -23,4 +23,14 @@ Gambar 4
 
 
 ### Login Aplikasi Demo
-Login Aplikasi Demo ini digunakan untuk Anda yang belum memiliki akun Layanan Mandiri 
+Login Aplikasi Demo ini digunakan untuk Anda yang belum memiliki akun Layanan Mandiri. Adapaun langkah-langkahnya sebagai berikut:
+1. Anda harus membuat akun layanan mandiri pada web demo. Cara membuat Akun ikuti langkah pada halaman ini https://github.com/OpenSID/wiki-mobile/wiki/Membuat-Akun-Layanan-Mandiri-di-Web-Demo
+2. Jika Anda sudah memiliki akun pada web demo, silahkan buka Aplikasi Mobile Layanan Mandiri OpenSID yang sudah terinstall di mobile Anda.
+3. Klik "Pilih Desa?" (Lihat Gambar1).
+4. Kemudian klik tombol "Demo" (Lihat Gambar2).
+5. Ketikan NIK atau Email (Lihat Gambar 5).  
+6. Ketikan PIN atau Password (Lihat Gambar 5).
+7. Klik tombol "Masuk" (Lihat Gambar 5).
+
+Gambar 5
+<img width="30%" alt="Login Demo Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160582090-7b06e12a-c3e2-459c-8386-1d6a9785bdf7.jpg">
