@@ -14,7 +14,7 @@
 * [Mendaftar Layanan mandiri dilakukan oleh warga melalui daftar online.](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-pendaftaran-akun-layanan-mandiri)
 * [Membuat Akun Layanan Mandiri di Web Demo](https://github.com/OpenSID/wiki-mobile/wiki/Membuat-Akun-Layanan-Mandiri-di-Web-Demo)
 
-## **[[Halaman Aplikasi Mobile]]**
+## **Halaman Aplikasi Mobile**
 **[[Login]]**
 * [Login Aplikasi Sudah Memiliki Akun](https://github.com/OpenSID/wiki-mobile/wiki/Login#login-aplikasi-sudah-memiliki-akun-layanan-mandiri)
 * [Login Aplikasi Demo](https://github.com/OpenSID/wiki-mobile/wiki/Login#login-aplikasi-demo)
