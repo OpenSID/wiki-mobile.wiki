@@ -25,4 +25,5 @@
 **[[Profil]]**<br>
 
 ## **Lainnya**
+**[[Tanya Jawab]]**<br>
 **[[Tahapan Rilis]]**<br>
