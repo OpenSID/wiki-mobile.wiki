@@ -25,5 +25,7 @@
 **[[Profil]]**<br>
 
 ## **Lainnya**
+**[Mengembangkan Panduan](https://github.com/OpenSID/wiki-mobile/wiki/Mengembangkan-Panduan-Aplikasi-Mobile-Layanan-Mandiri-dan-OpenSID-API)**<br>
+**[Petunjuk Panduan](https://github.com/OpenSID/wiki-mobile/wiki/Petunjuk-Memakai-Panduan-Aplikasi-Mobile-Layanan-Mandiri-dan-OpenSID-API)**<br>
 **[[Tanya Jawab]]**<br>
 **[[Tahapan Rilis]]**<br>
