@@ -12,6 +12,7 @@
 ### Pendaftaran Layanan Mandiri
 * [Mendaftar Layanan Mandiri melalui Operator Desa dengan datang langsung ke kantor desa.](https://github.com/OpenSID/OpenSID/wiki/Pendaftar-Layanan-Mandiri)
 * [Mendaftar Layanan mandiri dilakukan oleh warga melalui daftar online.](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-pendaftaran-akun-layanan-mandiri)
+* [Membuat Akun Layanan Mandiri di Web Demo](https://github.com/OpenSID/wiki-mobile/wiki/Membuat-Akun-Layanan-Mandiri-di-Web-Demo)
 
 ## **[[Halaman Aplikasi Mobile]]**
 **[[Login]]**
