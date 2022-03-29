@@ -11,13 +11,16 @@ Langkah-langkah login Aplikasi Mobile Layanan Mandiri OpenSID yaitu dengan car b
 7. Klik tombol "Masuk" (Lihat Gambar 4).
 
 Gambar 1
-<img width="17%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160218914-bca6aa88-b44d-4a96-8657-fd945c246dc9.jpg">
+<img width="30%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160218914-bca6aa88-b44d-4a96-8657-fd945c246dc9.jpg">
 Gambar 2
-<img width="17%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160218932-c60f7997-433d-4a57-996d-44308b731ae9.jpg">
+<img width="30%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160218932-c60f7997-433d-4a57-996d-44308b731ae9.jpg">
+
+
 Gambar 3
-<img width="17%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160524854-70e98625-592b-49a5-a676-364e5bea07d0.jpg">
+<img width="30%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160524854-70e98625-592b-49a5-a676-364e5bea07d0.jpg">
 Gambar 4
-<img width="17%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160524909-0f463a73-0396-4c85-bbe7-8a7bb48da83c.jpg"> 
+<img width="30%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160524909-0f463a73-0396-4c85-bbe7-8a7bb48da83c.jpg"> 
+
 
 ### Login Aplikasi Demo
 Login Aplikasi Demo ini digunakan untuk Anda yang belum memiliki akun Layanan Mandiri 
