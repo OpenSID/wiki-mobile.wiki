@@ -27,7 +27,7 @@ Pengguna Aplikasi Mobile ini harus sudah memiliki akun layanan mandiri dimasing-
 * [Mendaftar Layanan mandiri dilakukan oleh warga melalui daftar online.](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-pendaftaran-akun-layanan-mandiri)
 
 ### Demo
-Demo Aplikasi Mobile Layanan Mandiri OpenSID dapat diujicoba dengan download aplikasi di playstore dengan ketik opensid pada pencarian, kemudian klik install.  
+Demo Aplikasi Mobile Layanan Mandiri OpenSID dapat diujicoba dengan download aplikasi di Play Store dengan ketik opensid pada pencarian, kemudian klik instal, dan ikuti langkah-langkah penggunaan Aplikasi Demo pada halaman ini https://github.com/OpenSID/wiki-mobile/wiki/Login#login-aplikasi-demo
 
 ### Forum
 
