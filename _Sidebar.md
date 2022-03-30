@@ -37,10 +37,15 @@
 * [[Kotak Keluar]]
 
 **[[Dokumen]]**
-* [[]]
-* [[Agenda Desa]]
+* [[Daftar Dokumen]]
+* [[Unggah Dokumen Baru]]
 
 **[[Profil]]**<br>
+* [[Lihat Profil Lengkap]]
+* [[Dokumen Saya]]
+* [[Unduh Salinan KK]]
+* [[Ganti Pin]]
+* [[Keluar]]
 
 ## **Lainnya**
 **[Mengembangkan Panduan](https://github.com/OpenSID/wiki-mobile/wiki/Mengembangkan-Panduan-Aplikasi-Mobile-Layanan-Mandiri-dan-OpenSID-API)**<br>
