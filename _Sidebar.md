@@ -39,7 +39,7 @@
 **[[Dokumen]]**
 * [Daftar Dokumen](https://github.com/OpenSID/wiki-mobile/wiki/Dokumen#2-halaman-dokumen-akan-menampilkan-daftar-dokumen-yang-telah-di-unggah-yang-berisi-informasi-)
 * [Unggah Dokumen Baru](https://github.com/OpenSID/wiki-mobile/wiki/Dokumen#3-klik-tombol-unggah-dokumen-baru-untuk-menampilkan-formulir-unggah-dokumen-lihat-gambar-3-isi-sesuai-dengan-dokumen-apa-yang-akan-diunggah-dengan-cara)
-* [Gambar Tampilan Halam Dokumen](https://github.com/OpenSID/wiki-mobile/wiki/Dokumen#gambar-tampilan-halaman-dokumen)
+* [Gambar Tampilan Halaman Dokumen](https://github.com/OpenSID/wiki-mobile/wiki/Dokumen#gambar-tampilan-halaman-dokumen)
 
 **[[Profil]]**<br>
 * [Lihat Profil Lengkap](https://github.com/OpenSID/wiki-mobile/wiki/Profil#1-lihat-profil-lengkap)
