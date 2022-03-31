@@ -14,14 +14,14 @@
 ### 3. Klik Tombol Unggah Dokumen Baru untuk menampilkan formulir unggah dokumen, (lihat **Gambar 3**) isi sesuai dengan dokumen apa yang akan diunggah dengan cara:<br>
    a. Ketikan nama dokumen/berkas yang akan di unggah, misalkan Foto KTP. <br>
    b. Jenis Dokumen merupakan jenis dari dokumen tersebut yang di unggah, misalkan Fotokopi KTP (lihat **Gambar 4**) untuk mengetahui jenis dokumen lainnya. <br>
-   c. Dokumen yang akan diunggah dapat dilakukan dengan 2 cara yaitu 
-      1. Pilih file dari galeri (lihat **Gambar 5**).
+   c. Dokumen yang akan diunggah dapat dilakukan dengan 2 cara yaitu <br>
+```
+1. Pilih file dari galeri (lihat Gambar 5). <br>
+   File yang dapat diunggah ekstensi: pdf, png, jpg, jpeg, gif (lihat Gambar 6), Memilih Gambar atau Dokumen #1, kemudian pilih file yang akan di unggah #2.
 
-         File yang dapat diunggah ekstensi: pdf, png, jpg, jpeg, gif (lihat **Gambar 6**), Memilih Gambar atau Dokumen #1, kemudian pilih file yang akan di unggah #2.
-      2. Ambil gambar menggunakan kamera (lihat **Gambar 7**)
-
-         Tampilan kamera seperti yang terlihat pada tangkapan layar **Gambar 8**.
-  
+2. Ambil gambar menggunakan kamera (lihat Gambar 7)<br>
+   Tampilan kamera seperti yang terlihat pada tangkapan layar **Gambar 8**.
+```
          
 
 ### Gambar Tampilan Halaman Dokumen
