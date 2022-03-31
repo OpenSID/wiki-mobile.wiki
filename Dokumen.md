@@ -1,17 +1,17 @@
 **Fitur Dokumen** pada Aplikasi Mobile Layanan Mandiri OpenSID berisi tentang dokumen-dokumen pengguna yang telah di unggah ke aplikasi OpenSID baik yang ada di web maupun di mobile/handphone yang dapat diperlukan sebagai persyaratan ketika pengajuan surat, misalnya KTP, KK atau dokumen lainnya. Adapun langkah-langkah membuka halaman dokumen dan cara unggahnya sebagai berikut:
 
-1. Buka halaman dokumen dapat dilakukan dengan 3 cara yaitu: <br>
+### 1. Buka halaman dokumen dapat dilakukan dengan 3 cara yaitu: <br>
    a. Klik "Dokumen" pada halaman Beranda. <br>
    b. Klik "Dokumen Saya" pada halaman profil. <br>
    c. Klik Dokumen pada menu yang ada di bagian bawah (lihat **Gambar 1**).<br>
 
-2. Halaman dokumen akan menampilkan daftar dokumen yang telah di unggah yang berisi informasi: <br>
+### 2. Halaman dokumen akan menampilkan daftar dokumen yang telah di unggah yang berisi informasi: <br>
    a. Tentang tanggal dokumen diunggah. <br>
    b. Tentang judul dokumen. <br>
    c. Dokumen dapat di unduh dengan klik tombol unduh. <br>
    d. Apabila terdapat dokumen yang dirasa tidak dibutuhkan atau salah ketika unggah dokumen tersebut, maka dapat dihapus dengan cara klik tombol  (titik 3) paling kanan pada dokumen, kemudian klik hapus (lihat **Gambar 2**). <br>
 
-3. Klik Tombol Unggah Dokumen Baru untuk menampilkan formulir unggah dokumen, (lihat **Gambar 3**) isi sesuai dengan dokumen apa yang akan diunggah dengan cara:<br>
+### 3. Klik Tombol Unggah Dokumen Baru untuk menampilkan formulir unggah dokumen, (lihat **Gambar 3**) isi sesuai dengan dokumen apa yang akan diunggah dengan cara:<br>
    a. Ketikan nama dokumen/berkas yang akan di unggah, misalkan Foto KTP. <br>
    b. Jenis Dokumen merupakan jenis dari dokumen tersebut yang di unggah, misalkan Fotokopi KTP (lihat **Gambar 4**) untuk mengetahui jenis dokumen lainnya. <br>
    c. Dokumen yang akan diunggah dapat dilakukan dengan 2 cara yaitu 
