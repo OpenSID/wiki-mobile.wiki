@@ -41,11 +41,12 @@
 * [[Unggah Dokumen Baru]]
 
 **[[Profil]]**<br>
-* [[Lihat Profil Lengkap]]
-* [[Dokumen Saya]]
-* [[Unduh Salinan KK]]
-* [[Ganti Pin]]
-* [[Keluar]]
+* [Lihat Profil Lengkap](https://github.com/OpenSID/wiki-mobile/wiki/Profil#1-lihat-profil-lengkap)
+* [Dokumen Saya](https://github.com/OpenSID/wiki-mobile/wiki/Profil#2-dokumen-saya)
+* [Unduh Salinan KK](https://github.com/OpenSID/wiki-mobile/wiki/Profil#3-unduh-salinan-kk)
+* [Ganti Pin](https://github.com/OpenSID/wiki-mobile/wiki/Profil#4-ganti-pin)
+* [Keluar](https://github.com/OpenSID/wiki-mobile/wiki/Profil#5-keluar)
+* [Gambar Tampilan Halaman Profil](https://github.com/OpenSID/wiki-mobile/wiki/Profil#gambar-tampilan-halaman-profil)
 
 ## **Lainnya**
 **[Mengembangkan Panduan](https://github.com/OpenSID/wiki-mobile/wiki/Mengembangkan-Panduan-Aplikasi-Mobile-Layanan-Mandiri-dan-OpenSID-API)**<br>
