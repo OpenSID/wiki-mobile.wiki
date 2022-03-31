@@ -35,6 +35,7 @@
 **[[Pesan]]**
 * [[Kotak Masuk]]
 * [[Kotak Keluar]]
+* [Gambar Tampilan Halaman Pesan](https://github.com/OpenSID/wiki-mobile/wiki/Pesan#gambar-tampilan-halaman-pesan)
 
 **[[Dokumen]]**
 * [Daftar Dokumen](https://github.com/OpenSID/wiki-mobile/wiki/Dokumen#2-halaman-dokumen-akan-menampilkan-daftar-dokumen-yang-telah-di-unggah-yang-berisi-informasi-)
