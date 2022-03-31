@@ -21,7 +21,7 @@
 **[[Beranda]]**
 * [[Ajukan Surat]]
 * [[Arsip Surat]]
-* [[Profil Saya]]
+* [Profil Saya](https://github.com/OpenSID/wiki-mobile/wiki/Profil)
 * [[Dokumen]]
 * [[Bantuan]]
 * [[Agenda Desa]]
