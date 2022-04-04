@@ -17,6 +17,7 @@
 * [Login Aplikasi Demo](https://github.com/OpenSID/wiki-mobile/wiki/Login#login-aplikasi-demo)
 * [[Lupa Pin]]
 * [Gambar Tampilan Halaman Login](https://github.com/OpenSID/wiki-mobile/wiki/Login#gambar-tampilan-halaman-login)
+* [Gambar Tampilan Halaman Lupa Pin]https://github.com/OpenSID/wiki-mobile/wiki/Lupa-Pin#gambar-tampilan-lupa-pin
 
 **[[Beranda]]**
 * [[Ajukan Surat]]
