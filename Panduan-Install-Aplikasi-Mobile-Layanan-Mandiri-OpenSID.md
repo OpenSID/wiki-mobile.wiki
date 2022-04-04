@@ -3,7 +3,7 @@ Aplikasi Mobile Layanan Mandiri OpenSID dapat digunakan oleh pengguna dengan cat
 ### Panduan Install Aplikasi Mobile Layanan Mandiri OpenSID
 cara install aplikasi mobile layanan mandiri yaitu dengan langkah berikut:
 1. Buka Aplikasi Play Store di mobile/handphone Anda
-2. Pada menu pencarian ketikan opensid atau buka link https://play.google.com/store/apps/details?id=com.opensid, klik tombol instal atau klik **Layanan mandiri OpenSID** OpenDESA untuk melihat ulasan dan tentang aplikasi, serta fitur yang terbaru pada versi tersebut.
+2. Pada menu pencarian ketikan opensid atau buka [link ini](https://play.google.com/store/apps/details?id=com.opensid), klik tombol instal atau klik **Layanan mandiri OpenSID** OpenDESA untuk melihat ulasan dan tentang aplikasi, serta fitur yang terbaru pada versi tersebut.
 
 <img width="20%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160218922-634c8c59-9185-495c-9a9b-25ffc2f0b623.jpg">
 <img width="20%" alt="Install Aplikasi Mobile Layanan Mandiri OpenSID" src="https://user-images.githubusercontent.com/68048807/160320601-d67dbaf5-0376-4b7b-9198-24b7debc7a26.jpg">   
