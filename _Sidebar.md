@@ -33,8 +33,9 @@
 * [[Komentar Artikel]]
 
 **[[Pesan]]**
-* [[Kotak Masuk]]
-* [[Kotak Keluar]]
+* [Kirim Pesan](https://github.com/OpenSID/wiki-mobile/wiki/Pesan#1-kirim-pesan)
+* [Kotak Keluar](https://github.com/OpenSID/wiki-mobile/wiki/Pesan#2-pesan-kotak-keluar)
+* [Kotak Masuk](https://github.com/OpenSID/wiki-mobile/wiki/Pesan#3-pesan-kotak-masuk)
 * [Gambar Tampilan Halaman Pesan](https://github.com/OpenSID/wiki-mobile/wiki/Pesan#gambar-tampilan-halaman-pesan)
 
 **[[Dokumen]]**
