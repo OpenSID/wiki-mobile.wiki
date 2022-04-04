@@ -1,6 +1,6 @@
 Panduan update aplikasi mobile layanan mandiri OpenSID yaitu dengan langkah berikut:
 1. Buka Aplikasi Play Store di mobile/handphone Anda
-2. Pada menu pencarian ketikan opensid (lihat **Gambar 1** -> #1).
+2. Pada menu pencarian ketikan opensid (lihat **Gambar 1** -> #1) atau klik link https://play.google.com/store/apps/details?id=com.opensid.
 3. klik tombol update atau klik **Layanan mandiri OpenSID** OpenDESA untuk melihat ulasan dan tentang aplikasi, serta fitur yang terbaru pada versi tersebut (lihat **Gambar 1** -> #2).
 4. Untuk melihat fitur terbaru klik tanda panah yanga ada pada Halaman Layanan Mandiri Opensid Opendesa (lihat **Gambar 2**).
 5. Detail Fitur terbaru Layanan Mandiri Opensid Opendesa (lihat **Gambar 3**).
