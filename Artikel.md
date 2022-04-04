@@ -20,7 +20,7 @@ a. Pada halaman komentar akan ditampilkan daftar komentar pada artikel tersebut 
 b. Tulis komentar silahkan ketikan komentar pada form komentar (lihat **Gambar 6** -> #2 Tulis Komentar). <br>
 c. Kirim komentar dengan klik "tombol kirim komentar" (lihat **Gambar 6** -> #3 Kirim Komentar). <br>
 
-### Gambar Tampilan Halaman Pesan
+### Gambar Tampilan Halaman Artikel
 <img width="30%" alt="Halaman artikel" src="https://user-images.githubusercontent.com/68048807/161481888-5c8a70e6-f1ac-4f1a-adf3-2e94c29d57e1.jpg">
 <img width="30%" alt="Daftar artikel" src="https://user-images.githubusercontent.com/68048807/161481902-550fbe08-0d03-47e3-bf1b-91233fc36493.jpg">
 <img width="30%" alt="Halaman pesan" src="https://user-images.githubusercontent.com/68048807/161481911-b2849878-cec9-45be-96d6-d74bd705fc87.jpg">
