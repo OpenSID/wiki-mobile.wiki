@@ -27,10 +27,11 @@
 * [[Agenda Desa]]
 
 **[[Artikel]]**
-* [[Daftar Artikel]]
-* [[Isi Artikel]]
-* [[Share Artikel]]
-* [[Komentar Artikel]]
+* [Daftar Artikel](https://github.com/OpenSID/wiki-mobile/wiki/Artikel#1-daftar-artikel)
+* [Isi Artikel](https://github.com/OpenSID/wiki-mobile/wiki/Artikel#2-isi-artikel)
+* [Share Artikel](https://github.com/OpenSID/wiki-mobile/wiki/Artikel#3-berbagi-artikel)
+* [Komentar Artikel](https://github.com/OpenSID/wiki-mobile/wiki/Artikel#4-komentar-artikel)
+* [Gambar Tampilan Halaman Artikel](https://github.com/OpenSID/wiki-mobile/wiki/Artikel#gambar-tampilan-halaman-artikel)
 
 **[[Pesan]]**
 * [Kirim Pesan](https://github.com/OpenSID/wiki-mobile/wiki/Pesan#1-kirim-pesan)
