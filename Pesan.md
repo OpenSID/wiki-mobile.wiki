@@ -1,7 +1,7 @@
 **Fitur Pesan** pada Aplikasi Mobile Layanan Mandiri OpenSID berisi tentang pesan-pesan yang telah dikirimkan maupun diterima oleh pengguna. Adapun langkah membuka halaman pesan dan bagaiaman cara mengirim atau melihat pesan yang diterima dapat diikuti dengan langkah berikut:
 
 ### 1. Kirim Pesan
-a. Buka halaman pesan dengan cara klik "Pesan" pada menu dibawah (lihat **Gambar 1**). <br>
+a. Buka halaman pesan dengan cara klik "Pesan" pada menu di bawah (lihat **Gambar 1**). <br>
 b. Klik tombol "Kirim Pesan" (lihat **Gambar 2**). <br>
 c. Pada Halaman Kirim Pesan (lihat **Gambar 3**).<br>
 ```
@@ -12,13 +12,13 @@ c. Pada Halaman Kirim Pesan (lihat **Gambar 3**).<br>
 ```
 
 ### 2. Pesan Kotak Keluar
-a. Buka halaman pesan dengan cara klik "Pesan" pada menu dibawah (lihat **Gambar 1**). <br>
+a. Buka halaman pesan dengan cara klik "Pesan" pada menu di bawah (lihat **Gambar 1**). <br>
 b. Klik Kotak Keluar dan akan ditampilkan daftar "Kotak Keluar" (lihat **Gambar 4**). <br>.
 c. Klik pada daftar pesan keluar untuk melihat lebih detail/lengkap isi pesan (lihat **Gambar 5**). <br>
 d. Halaman detail pesan keluar (lihat **Gambar 6**). <br>
 
 ### 3. Pesan Kotak Masuk
-a. Buka halaman pesan dengan cara klik "Pesan" pada menu dibawah (lihat **Gambar 1**). <br>
+a. Buka halaman pesan dengan cara klik "Pesan" pada menu di bawah (lihat **Gambar 1**). <br>
 b. Klik Kotak Keluar dan akan ditampilkan daftar "Kotak Masuk"(lihat **Gambar 7**). <br>.
 c. Klik pada daftar pesan masuk untuk melihat lebih detail/lengkap isi pesan (lihat **Gambar 8**). <br>
 d. Halaman detail pesan masuk (lihat **Gambar 9**). <br>
