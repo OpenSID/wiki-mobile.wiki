@@ -3,7 +3,7 @@
 ### Halaman Daftar Bantuan
 1. Buka Halaman beranda, kemudian klik menu "Bantuan" (lihat **Gambar 1**).
 2. Tampilan daftar bantuan dapat dilihat pada **Gambar 2** -> **#1**. 
-3. Untuk kembali ke halaman beranda klik tanda panah yang ada disebelah judul "Daftar Bantuan" (lihat **Gambar 2** -> #2).
+3. Untuk kembali ke halaman beranda klik tanda panah yang ada disebelah judul "Daftar Bantuan" (lihat **Gambar 2** -> **#2**).
 
 
 ### Gambar Tampilan Halaman Daftar Bantuan
