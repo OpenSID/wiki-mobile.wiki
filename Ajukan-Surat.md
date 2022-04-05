@@ -1,4 +1,17 @@
+**Fitur Ajukan Surat** pada Aplikasi Mobile Layanan Mandiri OpenSID berisi tentang permohonan surat oleh pengguna ke desa. Adapun langkah membuka halaman ajukan surat dan bagaiamana cara mengirim atau melihat permohonan surat yang diterima dapat diikuti dengan langkah berikut:
 
+### 1. Riwayat Permohonan Surat
+Halaman riwayat permohonan surat merupakan daftar riwayat permohonan surat.<br>
+a. Buka halaman riwayat permohonan surat dengan cara klik "Ajukan Surat" pada halaman beranda (lihat **Gambar 1**).<br>
+b. Apabila pada halaman riwayat permohonan surat maka akan ditampilkan informasi berupa "Data tidak ditemukan". Untuk kembali ke halaman beranda klik tanda panah yang ada disebelah judul "Riwayat Permohonan Surat" (lihat **Gambar 2 -> #1**). <br>
+c. Klik tombol "Tambah" untuk membuat pengajuan surat (lihat **Gambar 2 -> #2**). <br>
+d. Pada halaman riwayat permohonan surat apabila sudah pernah mengajukan maka akan ditampilkan seperti tampilan layar (lihat **Gambar 3 -> #1**). <br>
+e. Untuk mengetahui status surat dapat digunakan filter surat (lihat **Gambar 3 -> #2**). <br>
+f. Jenis filter status surat dapat Anda lihat pada tangkapan layar **Gambar 4.** <br>
+g. Contoh status surat pada daftar permohonan surat (lihat **Gambar 11**). 
+
+### 2. Form Pengajuan Surat
+Halaman form pengajuan surat terdapat 2 bagian yaitu jenis layanan surat dan dokumen kelengkapan. Pada dokumen kelengkapan apabila Anda belum pernah unggah dokumen yang dibutuhkan seperti dokumen KTP, KK, dan dokumen lainnya, maka Anda dapat mengikuti langkah [Unggah Dokumen](https://github.com/OpenSID/wiki-mobile/wiki/Dokumen). 
 
 
 ### Gambar Tampilan Halaman Ajukan Surat
