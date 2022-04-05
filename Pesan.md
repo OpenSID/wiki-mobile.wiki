@@ -1,4 +1,4 @@
-**Fitur Pesan** pada Aplikasi Mobile Layanan Mandiri OpenSID berisi tentang pesan-pesan yang telah dikirimkan maupun diterima oleh pengguna. Adapun langkah membuka halaman pesan dan bagaiaman cara mengirim atau melihat pesan yang diterima dapat diikuti dengan langkah berikut:
+**Fitur Pesan** pada Aplikasi Mobile Layanan Mandiri OpenSID berisi tentang pesan-pesan yang telah dikirimkan maupun diterima oleh pengguna. Adapun langkah membuka halaman pesan dan bagaiamana cara mengirim atau melihat pesan yang diterima dapat diikuti dengan langkah berikut:
 
 ### 1. Kirim Pesan
 a. Buka halaman pesan dengan cara klik "Pesan" pada menu di bawah (lihat **Gambar 1**). <br>
